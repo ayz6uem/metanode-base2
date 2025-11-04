@@ -1,0 +1,4 @@
+.deps/
+.states/
+artifacts/
+task2/node_modules/
