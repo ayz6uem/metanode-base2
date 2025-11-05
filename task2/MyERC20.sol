@@ -3,6 +3,7 @@ pragma solidity ^0.8;
 
 import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
 
+// 测试网合约地址 0xCDaA9Aa66a0ef1cbCcc7a590A8a62df9b30C1Cea
 contract  MyERC20 is IERC20 {
 
     address master;
