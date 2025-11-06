@@ -25,6 +25,10 @@ contract  MyERC20 is IERC20 {
         return 1000;
     }
 
+    function decimals() external pure returns (uint8) {
+        return 8;
+    }
+
     function balanceOf(address account) external view returns (uint256) {
         return balances[account];
     }
