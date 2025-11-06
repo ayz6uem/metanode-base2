@@ -25,7 +25,7 @@ contract  MyERC20 is IERC20 {
         return 1000;
     }
 
-    function decimals() external pure returns (uint8) {
+    function decimals() public pure returns (uint8) {
         return 8;
     }
 
